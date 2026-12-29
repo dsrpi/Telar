@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#102b29">
+  <meta name="description" content="Your private personal CRM. Build meaningful connections, remember the details, and follow through.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Telar">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Telar — Personal CRM</title>
+</head>
+<body>
+  <div id="app"></div>
+  <dialog id="modal" class="modal"></dialog>
+  <div id="toast" role="status" aria-live="polite" class="toast"></div>
+  <noscript>Telar requires JavaScript to manage your local contact library.</noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
